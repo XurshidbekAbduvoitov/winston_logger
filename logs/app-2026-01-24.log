@@ -1,0 +1,2 @@
+{"level":"info","message":"MongoDB connected ✅","service":"winston-mongo-api","timestamp":"2026-01-24T14:50:33.965Z"}
+{"level":"info","message":"Server running on port 3000 ✅","service":"winston-mongo-api","timestamp":"2026-01-24T14:50:33.975Z"}
